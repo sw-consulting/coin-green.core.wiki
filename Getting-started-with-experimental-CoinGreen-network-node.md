@@ -1,4 +1,4 @@
-## Getting started with experimental CoinGreen network node
+
 
 1. Ensure that inbound\outbound traffic is allowed for TCP port 34558
 2. Install libraries and tools
