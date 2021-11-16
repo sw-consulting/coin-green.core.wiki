@@ -12,6 +12,7 @@
 8. Extract files to _/home/coingreen_. 
 Check/set execution permissions (_chmod +x_) to _coingreend_, _coingreen-cli_, _coingree-tx_, _start.sh_, _util/rpcuser.py_
 9. Execute _util/rpcuser.py coingreen_ 
+
 Sample output:
 ```
 String to be appended to coingreen.conf:
