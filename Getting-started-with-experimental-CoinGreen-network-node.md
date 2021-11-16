@@ -8,7 +8,7 @@
 4. Create user _coingreen_ with primary group _coingreen_  
 6. Add _coingreen_ user to _adm_ group
 **All further steps shall be executed by coingreen user.**
-7. Download CoinGreen ubuntu-binaries.zip at https://github.com/coin-green/coingreen-old-fork/releases/tag/v2.0.0.5
+7. Download CoinGreen ubuntu-binaries.zip at https://github.com/coin-green/coingreen/releases/tag/v2.0.0.6
 8. Extract files to _/home/coingreen_. 
 Check/set execution permissions (_chmod +x_) to _coingreend_, _coingreen-cli_, _coingree-tx_, _start.sh_, _util/rpcuser.py_
 9. Execute _util/rpcuser.py coingreen_ 
