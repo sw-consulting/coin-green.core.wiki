@@ -1,4 +1,4 @@
-1. Download CoinGreen windows-binaries.zip at https://github.com/coin-green/coingreen-old-fork/releases/tag/v2.0.0.5
+1. Download CoinGreen windows-binaries.zip at https://github.com/coin-green/coingreen/releases/tag/v2.0.0.6
 2. Extract files to any appropriate folder
 3. Execute coingreen.bat. This batch file will start CoinGreen GUI and connect it to network nodes.
 4. Upon the first startup the application will ask for CoinGreen data folder.  Select something that you consider reasonably safe from accident deletion.
