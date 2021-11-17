@@ -5,7 +5,9 @@
 5. Go to Help/Debug window/Console and execute the following commands:
 
 _* addnode 18.185.53.200:34558 add_ 
+
 _* addnode 3.227.12.32:34558 add_ 
+
 _* addnode 35.183.50.52:34558 add_
 
 6. Now your cliant app is connected to CoinGreen network. Upon the next launch previous configuration will be loaded and reused automatically
