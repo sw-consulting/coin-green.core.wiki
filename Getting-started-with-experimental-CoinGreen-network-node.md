@@ -33,6 +33,7 @@ _bind=<node ip address>:34558_
 If you are using AWS pls note that it provides two ip addresses - external and internal.  **Internal** address shall be used in this property.
 
 _addnode=<the other node 1 ip address>:34558_
+
 _addnode=<the other node 2 ip address>:34558_
 
 These two other nodes are required for startup only. More interconnection will be established automatically.
