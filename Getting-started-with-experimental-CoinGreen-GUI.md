@@ -1,11 +1,13 @@
 1. Download CoinGreen windows-binaries.zip at https://github.com/coin-green/coingreen/releases/tag/v2.0.0.6
 2. Extract files to any appropriate folder
-3. Start coingreen-gui.exe
+3. Start _coingreen-gui.exe_
 4. Upon the first startup the application will ask for CoinGreen data folder.  Select something that you consider reasonably safe from accident deletion.
 5. Go to Help/Debug window/Console and execute the following commands:
-* addnode 18.185.53.200:34558 add
-* addnode 3.227.12.32:34558 add
-* addnode 35.183.50.52:34558 add
+
+_* addnode 18.185.53.200:34558 add_
+_* addnode 3.227.12.32:34558 add_
+_* addnode 35.183.50.52:34558 add_
+
 6. Now your cliant app is connected to CoinGreen network. Upon the next launch previous configuration will be loaded and reused automatically
 
 coingreen-cli and coingreen-tx are bitcoin command-line utilities adopted for coingreen
