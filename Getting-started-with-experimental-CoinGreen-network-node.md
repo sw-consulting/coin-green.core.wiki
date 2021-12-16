@@ -1,5 +1,5 @@
 
-1. Download CoinGreen ubuntu-binaries.zip at https://github.com/coin-green/coingreen/releases/tag/v2.0.0.7
+1. Download CoinGreen ubuntu-binaries.zip at https://github.com/coin-green/coingreen/releases/tag/v2.0.0.8
 2. Ensure that inbound\outbound traffic is allowed for TCP port 34558
 3. Install libraries and tools
     -- _sudo apt-get update_
