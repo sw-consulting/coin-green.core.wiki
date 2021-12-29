@@ -7,7 +7,7 @@
 * addnode 18.185.53.200:34558 add 
 * addnode 35.183.50.52:34558 add
 ```
-6. Now your cliant app is connected to CoinGreen network. Upon the next launch previous configuration will be loaded and reused automatically
+6. Now your client app is connected to CoinGreen network. Upon the next launch previous configuration will be loaded and reused automatically
 
 _coingreen-cli.exe_ and _coingreen-tx_ are bitcoin command-line utilities adopted for coingreen
 You may find relevant help and manuals elesewhere.
