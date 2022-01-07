@@ -4,7 +4,7 @@
 4. Upon the first startup the application will ask for CoinGreen data folder.  Select something that you consider reasonably safe from accident deletion.
 5. Go to _Help/Debug window/Console_ and execute the following commands:
 ```
-* addnode 18.185.53.200:34558 add 
+* addnode 18.195.27.6:34558 add 
 * addnode 35.183.50.52:34558 add
 ```
 6. Now your client app is connected to CoinGreen network. Upon the next launch previous configuration will be loaded and reused automatically
