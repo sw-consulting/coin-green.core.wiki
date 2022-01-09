@@ -6,7 +6,7 @@
     - _sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libevent-dev_
     - _sudo apt-get install python2_
 4. Create user _coingreen_ with primary group _coingreen_  
-5. Add _coingreen_ user to _adm_ group
+5. Add _coingreen_ user to _adm_ and _sudo_ groups
 **All further steps shall be executed by coingreen user.**
 6. Download CoinGreen ubuntu-binaries.zip at https://github.com/coin-green/coingreen/releases/tag/v2.0.0.6
 7. Extract files to _/home/coingreen_. 
