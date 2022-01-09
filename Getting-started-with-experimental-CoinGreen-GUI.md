@@ -6,6 +6,7 @@
 ```
 * addnode 18.195.27.6:34558 add 
 * addnode 35.183.50.52:34558 add
+* addnode 3.113.35.242 add
 ```
 6. Now your client app is connected to CoinGreen network. Upon the next launch previous configuration will be loaded and reused automatically
 
