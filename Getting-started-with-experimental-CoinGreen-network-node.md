@@ -4,7 +4,7 @@
 3. Install libraries and tools
     - _sudo apt-get update_
     - _sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libevent-dev_
-    - _sudo apt-get python2_
+    - _sudo apt-get install python2_
 4. Create user _coingreen_ with primary group _coingreen_  
 5. Add _coingreen_ user to _adm_ group
 **All further steps shall be executed by coingreen user.**
