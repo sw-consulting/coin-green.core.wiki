@@ -2,9 +2,9 @@
 1. Download CoinGreen ubuntu-binaries.zip at https://github.com/coin-green/coingreen/releases/tag/v2.0.0.8
 2. Ensure that inbound\outbound traffic is allowed for TCP port 34558
 3. Install libraries and tools
-    -- _sudo apt-get update_
-    -- _sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libevent-dev_
-    -- _sudo apt_get python2_
+    - _sudo apt-get update_
+    - _sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libevent-dev_
+    - _sudo apt-get python2_
 4. Create user _coingreen_ with primary group _coingreen_  
 5. Add _coingreen_ user to _adm_ group
 **All further steps shall be executed by coingreen user.**
