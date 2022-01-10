@@ -1,4 +1,5 @@
-*  Ensure that inbound\outbound traffic is allowed for TCP port 34558
+# Setup
+* Ensure that inbound\outbound traffic is allowed for TCP port 34558
 * Install libraries and tools
     - _sudo apt-get update_
     - _sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libevent-dev_
@@ -25,10 +26,18 @@ LoUGX3-h9JbWHuOZh-kxkGzlTzewW4qJ3M_XwJcwI7o=
     
     _coingreen-cli_ and _coingreen-tx_ are bitcoing command-line utilities adopted for coingreen
     You may find relevant help and manuals elesewhere. 
-> THis reference may be a good starting point: [coingeeen-cli help](https://chainquery.com/bitcoin-cli)
+> This reference may be a good starting point: [coingeeen-cli help](https://chainquery.com/bitcoin-cli)
 
 * Open coingreen configuration file at _conf/coingreen.conf_, append string to configuration file as suggested above.
 * Uncomment and set the following properties in configuration file:
     _bind=<node ip address>:34558_       
     If you are using AWS pls note that it provides two ip addresses - external and internal.  **Internal** address shall be used in this property.
 * Configure connections to two existing nodes. _conf/coingreen.conf_  includes detailed explanation how to do it using _connect_ or _addnode_ commands. If you are configuring or maintaining several nodes please avoid circular references. 
+
+# Startup
+Distribution package includes two sample files that show how to start CoinGreen network node:
+* start.sh - simple one-liner shell script
+```
+/home/coingreen/coingreend -conf=/home/coingreen/conf/coingreen.conf -datadir=/home/coingreen/data -daemon -disablewallet=true -txindex=0
+```
+Note that this script will start the node as daemon (background process, with no wallet and the node will be ligthweighted, without full transaction index).  If you want to run full node please change _txindex=0_ to _txindex=1_
