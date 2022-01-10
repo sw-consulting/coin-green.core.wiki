@@ -11,27 +11,22 @@
 Check/set execution permissions (_chmod +x_) to _coingreend_, _coingreen-cli_, _coingree-tx_, _start.sh_, _util/rpcuser.py_
 7. Execute _util/rpcuser.py coingreen_ 
 
-Sample output:
+    Sample output:
 ```
-String to be appended to coingreen.conf:
-rpcauth=coingreen:59a4dd294f929381e786359f22df686$3323963049e88cebf73f2458efa2c3a4287d2299e5efb7f162417b2116960a33
-Your password:
-LoUGX3-h9JbWHuOZh-kxkGzlTzewW4qJ3M_XwJcwI7o=
+    String to be appended to coingreen.conf:
+    rpcauth=coingreen:59a4dd294f929381e786359f22df686$3323963049e88cebf73f2458efa2c3a4287d2299e5efb7f162417b2116960a33
+    Your password:
+    LoUGX3-h9JbWHuOZh-kxkGzlTzewW4qJ3M_XwJcwI7o=
 ```
-8. Open coingreen configuration file at _conf/coingreen.conf_
 
-Append string to configuration file as suggested above.
-The password created will be RPC user password for user _coingreen_ and can be used for _coingreen-cli_ utility.
-   (ports -- configuration file)
+8. The password created will be RPC user password for user _coingreen_ and can be used for _coingreen-cli_ utility.
+    
+    _coingreen-cli_ and _coingreen-tx_ are bitcoing command-line utilities adopted for coingreen
+    You may find relevant help and manuals elesewhere. 
+> [coingeeen-cli help](https://chainquery.com/bitcoin-cli)
 
-_coingreen-cli_ and _coingreen-tx_ are bitcoing command-line utilities adopted for coingreen
-You may find relevant help and manuals elesewhere.
-
-9. Uncomment and set the following properties in configuration file:
-_bind=<node ip address>:34558_       
-If you are using AWS pls note that it provides two ip addresses - external and internal.  **Internal** address shall be used in this property.
-```
-addnode=<the other node 1 ip address>:34558
-addnode=<the other node 2 ip address>:34558
-```
-These two other nodes are required for startup only. More interconnection may be established automatically.
+9. Open coingreen configuration file at _conf/coingreen.conf_, append string to configuration file as suggested above.
+10. Uncomment and set the following properties in configuration file:
+    _bind=<node ip address>:34558_       
+    If you are using AWS pls note that it provides two ip addresses - external and internal.  **Internal** address shall be used in this property.
+11. Configure connections to two existing nodes. _conf/coingreen.conf_  includes detailed explanation how to do it using _connect_ or _addnode_ commands. If you are configuring or maintaining several nodes please avoid circular references. 
