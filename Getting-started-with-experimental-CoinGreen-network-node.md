@@ -19,6 +19,7 @@ Your password:
 LoUGX3-h9JbWHuOZh-kxkGzlTzewW4qJ3M_XwJcwI7o=
 ```
 8. Open coingreen configuration file at _conf/coingreen.conf_
+
 Append string to configuration file as suggested above.
 The password created will be RPC user password for user _coingreen_ and can be used for _coingreen-cli_ utility.
    (ports -- configuration file)
@@ -33,4 +34,4 @@ If you are using AWS pls note that it provides two ip addresses - external and i
 addnode=<the other node 1 ip address>:34558
 addnode=<the other node 2 ip address>:34558
 ```
-These two other nodes are required for startup only. More interconnection will be established automatically.
+These two other nodes are required for startup only. More interconnection may be established automatically.
