@@ -42,3 +42,6 @@ Distribution package includes two sample files that show how to start CoinGreen 
                            -daemon -disablewallet=true -txindex=0
 ```
 Note that this script will start the node as daemon (background process, with no wallet and the node will be ligthweighted, without full transaction index).  If you want to run full node please change _txindex=0_ to _txindex=1_  [(the explanation)](https://bitcoin.stackexchange.com/questions/35707/what-are-pros-and-cons-of-txindex-option)
+
+* coingreen.service - systemd control file located at service folder
+> [systemd explanation](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
