@@ -1,1 +1,1 @@
-[coingreen blockchain explorer](http://3.113.35.242:8080/)
+[coingreen blockchain explorer](http://pluto.coingreen.tech:8080/)
