@@ -17,7 +17,8 @@
     Sample output:
 ```
 String to be appended to coingreen.conf:
-rpcauth=coingreen:59a4dd294f929381e786359f22df686323963049e88cebf73f2458efa2c3a4287d2299e5efb7f162417b2116960a33
+rpcauth=coingreen:
+59a4dd294f929381e786359f22df686323963049e88cebf73f2458efa2c3a4287d2299e5efb7f162417b2116960a33
 Your password:
 LoUGX3-h9JbWHuOZh-kxkGzlTzewW4qJ3M_XwJcwI7o=
 ```
