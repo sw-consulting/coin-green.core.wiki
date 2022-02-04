@@ -24,15 +24,19 @@ LoUGX3-h9JbWHuOZh-kxkGzlTzewW4qJ3M_XwJcwI7o=
 ```
 
 * The password created will be RPC user password for user _coingreen_ and can be used for _coingreen-cli_ utility.
-    
     _coingreen-cli_ and _coingreen-tx_ are bitcoing command-line utilities adopted for coingreen
-    You may find relevant help and manuals elesewhere. 
+    You may find relevant help and manuals elsewhere. 
 > This reference may be a good starting point: [bitcoin-cli help](https://chainquery.com/bitcoin-cli)
 
 * Open coingreen configuration file at _conf/coingreen.conf_, append string to configuration file as suggested above.
 * Uncomment and set the following properties in configuration file:
-    _bind=<node ip address>:34558_       
-    If you are using AWS pls note that it provides two ip addresses - external and internal.  **Internal** address shall be used in this property.
+    _bind=\<node ip address\>:34558_       
+    If you are using AWS pls note that it provides two IPv4 addresses - external and internal.  **Internal** address shall be used in this property.
+    If IPv6 address is used [address]:port notation shall be applied.
+    THe picture below illustrates ccorrect address binding configuration for Amazon LightSail node.
+
+[[https://github.com/coin-green/genesis/blob/main/wiki-images/bind.jpg|alt=address binding]]    
+
 * Configure connections to two existing nodes. _conf/coingreen.conf_  includes detailed explanation how to do it using _connect_ or _addnode_ commands. If you are configuring or maintaining several nodes please avoid circular references. 
 
 # Startup
